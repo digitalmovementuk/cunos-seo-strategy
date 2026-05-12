@@ -1,0 +1,200 @@
+{
+  "client_url": "https://www.cunos.co.uk",
+  "slug": "cunos-co-uk",
+  "market": "uk",
+  "lang": "en",
+  "currency": "GBP",
+  "rendered_at": "2026-05-12",
+  "services": [
+    {
+      "name": "Cashflow Forecast",
+      "role": "Strategic anchor",
+      "head_terms_count": 4,
+      "cluster_volume": 6100,
+      "avg_cpc": 12.87,
+      "avg_kd_est": 56,
+      "top5_share": 3
+    },
+    {
+      "name": "Senior Finance Support",
+      "role": "Volume engine (via variants)",
+      "head_terms_count": 7,
+      "cluster_volume": 3240,
+      "avg_cpc": 8.86,
+      "avg_kd_est": 48,
+      "top5_share": 1
+    },
+    {
+      "name": "Management Reporting",
+      "role": "High-CPC niche",
+      "head_terms_count": 2,
+      "cluster_volume": 780,
+      "avg_cpc": 11.62,
+      "avg_kd_est": 43,
+      "top5_share": 1
+    },
+    {
+      "name": "AI & Automation",
+      "role": "GEO/AEO authority (Coming 2026)",
+      "head_terms_count": 0,
+      "cluster_volume": 500,
+      "avg_cpc": null,
+      "avg_kd_est": 52,
+      "top5_share": 0
+    }
+  ],
+  "keywords": [
+    {
+      "phrase": "cash flow forecast",
+      "volume": 3600,
+      "cpc": 9.98,
+      "kd_est": 60,
+      "cluster": "Cashflow Forecast"
+    },
+    {
+      "phrase": "fractional cfo",
+      "volume": 1300,
+      "cpc": 14.22,
+      "kd_est": 71,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "cashflow forecast",
+      "volume": 1300,
+      "cpc": 9.98,
+      "kd_est": 57,
+      "cluster": "Cashflow Forecast"
+    },
+    {
+      "phrase": "cash flow forecasting",
+      "volume": 880,
+      "cpc": 9.98,
+      "kd_est": 56,
+      "cluster": "Cashflow Forecast"
+    },
+    {
+      "phrase": "monthly management accounts",
+      "volume": 390,
+      "cpc": 18.12,
+      "kd_est": 47,
+      "cluster": "Management Reporting"
+    },
+    {
+      "phrase": "cashflow management",
+      "volume": 320,
+      "cpc": 21.53,
+      "kd_est": 51,
+      "cluster": "Cashflow Forecast"
+    },
+    {
+      "phrase": "cfo services",
+      "volume": 320,
+      "cpc": 16.61,
+      "kd_est": 47,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "finance consultant",
+      "volume": 320,
+      "cpc": 7.33,
+      "kd_est": 45,
+      "cluster": "Umbrella"
+    },
+    {
+      "phrase": "outsourced cfo",
+      "volume": 260,
+      "cpc": 9.47,
+      "kd_est": 53,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "management accounts services",
+      "volume": 390,
+      "cpc": 5.11,
+      "kd_est": 38,
+      "cluster": "Management Reporting"
+    },
+    {
+      "phrase": "part time finance director",
+      "volume": 390,
+      "cpc": 3.06,
+      "kd_est": 37,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "interim finance director",
+      "volume": 260,
+      "cpc": 5.15,
+      "kd_est": 37,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "fractional finance director",
+      "volume": 390,
+      "cpc": 0.0,
+      "kd_est": 37,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "outsourced finance director",
+      "volume": 320,
+      "cpc": 0.0,
+      "kd_est": 39,
+      "cluster": "Senior Finance Support"
+    },
+    {
+      "phrase": "outsourced finance services",
+      "volume": 90,
+      "cpc": 7.82,
+      "kd_est": 38,
+      "cluster": "Umbrella"
+    },
+    {
+      "phrase": "finance director services",
+      "volume": 90,
+      "cpc": 8.83,
+      "kd_est": 50,
+      "cluster": "Senior Finance Support"
+    }
+  ],
+  "top5": [
+    "cash flow forecast",
+    "fractional cfo",
+    "cashflow forecast",
+    "cash flow forecasting",
+    "monthly management accounts"
+  ],
+  "totals": {
+    "total_volume_per_mo": 10620,
+    "weighted_avg_cpc_priced_gbp": 10.72,
+    "top5_volume_per_mo": 7470,
+    "conservative_inq_per_mo_at_maturity": 84,
+    "stretch_inq_per_mo_at_maturity": 197,
+    "conservative_cumulative_year_one": 487,
+    "stretch_cumulative_year_one": 1142
+  },
+  "architecture": {
+    "tier1": 4,
+    "tier2": 16,
+    "tier3": 40,
+    "tier4": 70,
+    "tier5": 56,
+    "tier6": 14,
+    "total": 200
+  },
+  "data_source": {
+    "semrush_db": "uk",
+    "pulled": "2026-05-12",
+    "endpoints": [
+      "phrase_these"
+    ],
+    "notes": "phrase_kdi quota hit; KD modelled from competition \u00d7 log(volume). Conservative model."
+  },
+  "dates": {
+    "signoff": "2026-05-15",
+    "production_start": "2026-05-18",
+    "launch": "2026-07-13",
+    "first_inquiries": "2026-10-12",
+    "material_wave": "2027-01-13"
+  }
+}
